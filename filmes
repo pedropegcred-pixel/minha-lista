@@ -1,1 +1,11 @@
-
+#EXTM3U
+#EXTINF:-1 tvg-name="A Casa da Armadilha" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k1sUHYBO8heFYs0ni1bE8K3ioFq.jpg" group-title="FILMES | Lançamentos",A Casa da Armadilha
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/124.mp4
+#EXTINF:-1 tvg-name="A Carta de Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kU9HRH9WLoFc6GQNyYsNzkaVns2.jpg" group-title="FILMES | Lançamentos",A Carta de Natal
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/130.mp4
+#EXTINF:-1 tvg-name="A Casa dos Segredos Enterrados" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uTSvLQrZb02MayBilIg5U8ltRE3.jpg" group-title="FILMES | Lançamentos",A Casa dos Segredos Enterrados
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/136.mp4
+#EXTINF:-1 tvg-name="10DANCE" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iQOIOz8BZ2QLMyFJ7Leo9izSyti.jpg" group-title="FILMES | Lançamentos",10DANCE
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/140.mp4
+#EXTINF:-1 tvg-name="31 Minutos Natal Escaldante" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lt0IpOhrvhPOzQkQOvg2xK25bZ1.jpg" group-title="FILMES | Lançamentos",31 Minutos Natal Escaldante
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/144.mp4
